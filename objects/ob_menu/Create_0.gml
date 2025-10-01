@@ -13,6 +13,9 @@ function page_switch(_page)
 {
 	select_index = 0;
 	select_page = _page;
+    page_anim_button = array_create(array_length(menu[select_page]), 0);
+    page_anim_button_y = array_create(array_length(menu[select_page]), 0);
+    page_timer = 0;
 }
 
 menu[PAGE.Main] = [
@@ -42,3 +45,6 @@ menu[PAGE.Extra] = [
 
 select_page = 0;
 select_index = 0;
+page_anim_button = array_create(array_length(menu[select_page]), 0);
+page_anim_button_y = array_create(array_length(menu[select_page]), 0);
+page_timer = 0;

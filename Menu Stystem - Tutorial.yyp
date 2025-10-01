@@ -1,0 +1,42 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Menu Stystem - Tutorial",
+  "AudioGroups":[
+    {"$GMAudioGroup":"","%Name":"audiogroup_default","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2024.13.1.193",
+  },
+  "name":"Menu Stystem - Tutorial",
+  "resources":[
+    {"id":{"name":"fnt_menu","path":"fonts/fnt_menu/fnt_menu.yy",},},
+    {"id":{"name":"ob_background","path":"objects/ob_background/ob_background.yy",},},
+    {"id":{"name":"ob_menu","path":"objects/ob_menu/ob_menu.yy",},},
+    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"global_options","path":"scripts/global_options/global_options.yy",},},
+    {"id":{"name":"sp_background","path":"sprites/sp_background/sp_background.yy",},},
+    {"id":{"name":"sp_button","path":"sprites/sp_button/sp_button.yy",},},
+    {"id":{"name":"sp_selector","path":"sprites/sp_selector/sp_selector.yy",},},
+    {"id":{"name":"sp_slider","path":"sprites/sp_slider/sp_slider.yy",},},
+    {"id":{"name":"sp_sliderLine","path":"sprites/sp_sliderLine/sp_sliderLine.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
