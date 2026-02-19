@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sp_slider",
   "bboxMode":0,
   "bbox_bottom":13,
@@ -12,8 +12,8 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"989a2c2a-c23f-4f8c-8b4a-eb948f50e5d8","name":"989a2c2a-c23f-4f8c-8b4a-eb948f50e5d8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"287dc230-63c9-43f7-b6b9-7a84a7823d76","name":"287dc230-63c9-43f7-b6b9-7a84a7823d76","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"989a2c2a-c23f-4f8c-8b4a-eb948f50e5d8","name":"989a2c2a-c23f-4f8c-8b4a-eb948f50e5d8","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"287dc230-63c9-43f7-b6b9-7a84a7823d76","name":"287dc230-63c9-43f7-b6b9-7a84a7823d76","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -45,8 +45,8 @@
   },
   "origin":4,
   "parent":{
-    "name":"Menu Stystem - Tutorial",
-    "path":"Menu Stystem - Tutorial.yyp",
+    "name":"Sprites",
+    "path":"folders/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

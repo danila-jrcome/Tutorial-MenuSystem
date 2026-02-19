@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sp_button",
   "bboxMode":0,
   "bbox_bottom":47,
@@ -12,8 +12,8 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"335870c9-d885-42e4-b1e7-d3847e8ca8bc","name":"335870c9-d885-42e4-b1e7-d3847e8ca8bc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"8af8d243-15c9-4d93-b062-2dcd2a8a863d","name":"8af8d243-15c9-4d93-b062-2dcd2a8a863d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"335870c9-d885-42e4-b1e7-d3847e8ca8bc","name":"335870c9-d885-42e4-b1e7-d3847e8ca8bc","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"8af8d243-15c9-4d93-b062-2dcd2a8a863d","name":"8af8d243-15c9-4d93-b062-2dcd2a8a863d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -45,8 +45,8 @@
   },
   "origin":0,
   "parent":{
-    "name":"Menu Stystem - Tutorial",
-    "path":"Menu Stystem - Tutorial.yyp",
+    "name":"Sprites",
+    "path":"folders/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

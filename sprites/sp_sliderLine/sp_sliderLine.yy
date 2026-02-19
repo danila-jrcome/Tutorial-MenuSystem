@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sp_sliderLine",
   "bboxMode":0,
   "bbox_bottom":5,
@@ -12,7 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"452035ab-a3ce-451d-97d3-90ec8522e072","name":"452035ab-a3ce-451d-97d3-90ec8522e072","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"452035ab-a3ce-451d-97d3-90ec8522e072","name":"452035ab-a3ce-451d-97d3-90ec8522e072","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -44,8 +44,8 @@
   },
   "origin":3,
   "parent":{
-    "name":"Menu Stystem - Tutorial",
-    "path":"Menu Stystem - Tutorial.yyp",
+    "name":"Sprites",
+    "path":"folders/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

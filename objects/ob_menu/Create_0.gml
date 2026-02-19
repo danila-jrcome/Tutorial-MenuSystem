@@ -43,8 +43,4 @@ menu[PAGE.Extra] = [
 ["Назад", function() { page_switch(PAGE.Main) }]
 ]
 
-select_page = 0;
-select_index = 0;
-page_anim_button = array_create(array_length(menu[select_page]), 0);
-page_anim_button_y = array_create(array_length(menu[select_page]), 0);
-page_timer = 0;
+page_switch(0);
