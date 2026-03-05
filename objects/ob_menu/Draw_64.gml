@@ -13,28 +13,22 @@ for(var i = 0; i < array_length(_arrPage); i++)
     var _animScale_y = page_anim_button_y[i];
 	
     // Parameters
-    var butt_w = string_width(_text);
-    var butt_h = 48;
-    
-    var butt_padX = 20 + 24*_animScale;
-    var butt_padY = 0;
+    var butt_arr = page_buttons[i];
+    var butt_x = butt_arr[0];
+    var butt_y = butt_arr[1];
+    var butt_w = butt_arr[2];
+    var butt_h = butt_arr[3];
+
+    var butt_pad_x = butt_padding_x + 24*_animScale;
+    var butt_pad_y = butt_padding_y;
     
     var butt_subImage = 0;
-
-    
-    // Slider
-    var slider_w = 150;
-    var slider_sap = 24;
-    if (array_length(_arrBut) > 2) butt_w += slider_w + slider_sap*2 + string_width("100%");
     
     // Position
     var _ySap = 64;
     
-    var start_x = display_get_gui_width()/2;
-    var start_y = display_get_gui_height()/2 - _ySap*(array_length(_arrPage)-1)/2;
-    
-	var _x = start_x - butt_w/2;
-	var _y = start_y + _ySap*i + 50 * (1-_animScale_y);
+	var _x = menu_x + butt_x;
+	var _y = menu_y + butt_y + 50 * (1-_animScale_y);
     
     // If button is select
     if (i == select_index) 
@@ -45,7 +39,7 @@ for(var i = 0; i < array_length(_arrPage); i++)
     
     
     // Draw
-    draw_sprite_stretched(sp_button, butt_subImage, _x-butt_padX, _y-butt_h/2 - butt_padY, butt_w + butt_padX*2, butt_h + butt_padY*2);
+    draw_sprite_stretched(sp_button, butt_subImage, _x-butt_pad_x, _y-butt_h/2 - butt_pad_y, butt_w + butt_pad_x*2, butt_h + butt_pad_y*2);
     draw_set_color(_color);
 	if (array_length(_arrBut) > 2)
 	{
@@ -65,9 +59,9 @@ for(var i = 0; i < array_length(_arrPage); i++)
 	}
 	
 
-    var _selector_pad = butt_padX/2 - 4 + sin(current_time/50)*2;
-    draw_sprite_ext(sp_selector, 0, _x-_selector_pad, _y, 1, 1, 0, _color, _animScale);
-    draw_sprite_ext(sp_selector, 0, _x+butt_w+_selector_pad, _y, -1, 1, 0, _color, _animScale);
+    var _selector_pad = butt_pad_x/2 - 4 + sin(current_time/50)*2;
+    draw_sprite_ext(sp_selector, 0, _x-_selector_pad, _y, 1, 1, 0, _color, _animScale*_animScale_y);
+    draw_sprite_ext(sp_selector, 0, _x+butt_w+_selector_pad, _y, -1, 1, 0, _color, _animScale*_animScale_y);
     
 	draw_text(_x, _y, _text);
 }
