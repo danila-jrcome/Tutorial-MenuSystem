@@ -184,5 +184,5 @@ function stControl_keyboard()
     }
 }
 
-stateControl = stControl_keyboard;
+stateControl = stControl_mouse;
 #endregion

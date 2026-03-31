@@ -25,8 +25,6 @@ for(var i = 0; i < array_length(_arrPage); i++)
     var butt_subImage = 0;
     
     // Position
-    var _ySap = 64;
-    
 	var _x = menu_x + butt_x;
 	var _y = menu_y + butt_y + 50 * (1-_animScale_y);
     
